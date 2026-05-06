@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "977186360917",
+    "firebase_url": "https://my2app-80cb6-default-rtdb.firebaseio.com",
+    "project_id": "my2app-80cb6",
+    "storage_bucket": "my2app-80cb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977186360917:android:835895f25721b54c5fcedc",
+        "android_client_info": {
+          "package_name": "com.example.flutte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkIZeH6up7R_9gkpx9Tl8EJt7Hq2h41CI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:977186360917:android:141b442c6525a30f5fcedc",
+        "android_client_info": {
+          "package_name": "com.example.my_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkIZeH6up7R_9gkpx9Tl8EJt7Hq2h41CI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
